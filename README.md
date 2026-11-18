@@ -1,1 +1,1 @@
-<h1 align="center">Hi 👋, I'm Fredy Gunawan</h1>
+<h1 align="center">Hi 👋, I'm Fredy</h1>
